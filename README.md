@@ -7,7 +7,7 @@ Scripts d'initialisation rapide pour un serveur Linux (Debian / Ubuntu) dans le 
 Par défaut, le script crée l'usager `nadine`. Pour utiliser votre propre prénom :
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/nadineprofesseur/vps/refs/heads/main/bin/initialiser-serveur.sh -o /tmp/init.sh && sudo bash /tmp/init.sh prenom-etudiant
+curl -fsSL https://raw.githubusercontent.com/nadineprofesseur/vps/refs/heads/main/bin/initialiser-serveur.sh -o /tmp/init.sh && sudo bash /tmp/init.sh nadine
 ```
 ## Initialisation rapide
 
